@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "esnext",  // Enable Modern JS Feature
+    "module": "nodenext",  // uses ES module syntax (import/export), not commonJS
+    "rootDir": "./src",  // Source file location
+    "outDir": "./dist",  // Where compiled JS will be placed
+    "strict": true,  // Enables all strict type-checking
+    "esModuleInterop": true,  // Enable importing CommonJS Module using ESM Syntax
+    "moduleResolution": "nodenext",  // Dont use Node (default). It dont understand ESM Syntax.
+    "skipLibCheck": true  // Skip type checking for node_modules
+  },
+  "include": ["src"]  // Compile only src folder
+}
